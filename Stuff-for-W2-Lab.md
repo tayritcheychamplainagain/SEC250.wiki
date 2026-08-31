@@ -24,7 +24,7 @@ Q5
 
 Q6
 
-![alt]()
+![alt](https://github.com/tayritcheychamplainagain/SEC250/blob/main/Screenshot%202026-08-31%20131012.png)
 
 Q7
 
