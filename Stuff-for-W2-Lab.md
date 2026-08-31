@@ -18,7 +18,7 @@ Having both FTP and SAMBA open especially concerns me, FTP is an inherently inse
 
 Q5
 
-![alt]()
+![alt](https://github.com/tayritcheychamplainagain/SEC250/blob/main/Screenshot%202026-08-31%20130402.png)
 
 Q6
 
