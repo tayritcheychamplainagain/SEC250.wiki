@@ -1,5 +1,5 @@
 Q1
-![alt](url)
+![alt](https://github.com/tayritcheychamplainagain/SEC250/blob/main/Screenshot%202026-08-31%20123522.png)
 
 Q2
 
