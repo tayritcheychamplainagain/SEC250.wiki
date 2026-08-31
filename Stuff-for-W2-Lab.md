@@ -28,8 +28,4 @@ Q6
 
 Q7
 
-![alt]()
-
-Q8
-
-![alt]()
+username to access ssh was arodriguez, pass was the one already listed. 
