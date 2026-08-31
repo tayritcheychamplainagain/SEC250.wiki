@@ -20,6 +20,8 @@ Q5
 
 ![alt](https://github.com/tayritcheychamplainagain/SEC250/blob/main/Screenshot%202026-08-31%20130402.png)
 
+![alt](https://github.com/tayritcheychamplainagain/SEC250/blob/main/Screenshot%202026-08-31%20130608.png)
+
 Q6
 
 ![alt]()
