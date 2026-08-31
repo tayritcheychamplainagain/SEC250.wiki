@@ -12,7 +12,9 @@ Q3
 
 Q4
 
-![alt]()
+![alt](https://github.com/tayritcheychamplainagain/SEC250/blob/main/Screenshot%202026-08-31%20125523.png)
+
+Having both FTP and SAMBA open especially concerns me, FTP is an inherently insecure (nonencrypted) protocol and SAMBA has some known security vulnerabilities
 
 Q5
 
