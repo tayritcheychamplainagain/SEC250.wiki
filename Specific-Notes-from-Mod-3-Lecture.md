@@ -7,3 +7,5 @@ File Permissions (on Linux)
 Split into three groups; Group, Public, and Owner
 
 "chmod 740" for instance would give owner Read, Write, and Execute, a group would be given Read privileges, and public (anyone) would be given no permissions to access the file.
+
+![alt](url)
