@@ -28,4 +28,10 @@ Q6
 
 Q7
 
-username to access ssh was arodriguez, pass was the one already listed. 
+I found a weird folder with various programs (cat, find, less, ls, pwd) in it, which to me signals evidence of a foreign actor in the system, why would these program executables be there? I think an attack is going on.
+
+![alt](https://github.com/tayritcheychamplainagain/SEC250/blob/main/Screenshot%202026-09-05%20151907.png)
+
+Q8 
+
+1. 
